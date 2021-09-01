@@ -5,7 +5,7 @@
 
 2. Think about messaging how you want it to be when you attend. So many events are just just ‘here is the lineup, here is the venue and date, here is some art’ whereas event concepts are very attractive to people and really grow a community. This doesn't **have** to be a theme, but it should probably be a **vibe** at the very least.
 
-3. 
+3. Cherish and do not compromise on artistic & creative integrity
 
 4. Agree with your collaborators on the concrete goals for an event to avoid later confusion and scrambling. Some examples:
     * If an event is **supposed** to have a particular theme, e.g. to stick to a particular music genre, talk with collaborators on some guest DJs who would actually fit that genre before inviting those people
